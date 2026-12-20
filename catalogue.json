@@ -4,10 +4,40 @@
   "name": "Vesper Providers",
   "enabled": true,
   "modules": [
-    {"file":"vesper-uniquestream-1.0.0.zip","category":"Anime","presentation":{"category":"Anime","purpose":"Anime (JSON API)","recommended":false,"language":"Japanese Sub/Dub","languages":["sub","dub"],"iconUrl":""},"changelog":["1.0.0: Initial Vesper port."]},
-    {"file":"vesper-tokyoinsider-1.0.0.zip","category":"Anime","presentation":{"category":"Anime","purpose":"Anime (HTML scrape)","recommended":false,"language":"Japanese","languages":["sub"],"iconUrl":""},"changelog":["1.0.0: Initial Vesper port."]},
-    {"file":"vesper-netflixmirror-1.0.0.zip","category":"Movies & TV","presentation":{"category":"Movies & TV","purpose":"Movies and series (NetMirror)","recommended":false,"language":"Multi","languages":["sub"],"iconUrl":""},"changelog":["1.0.0: Initial Vesper port."]},
-    {"file":"vesper-primemirror-1.0.0.zip","category":"Movies & TV","presentation":{"category":"Movies & TV","purpose":"Movies and series (PrimeMirror)","recommended":false,"language":"Multi","languages":["sub"],"iconUrl":""},"changelog":["1.0.0: Initial Vesper port."]},
-    {"file":"vesper-disneymirror-1.0.0.zip","category":"Movies & TV","presentation":{"category":"Movies & TV","purpose":"Movies and series (DisneyMirror)","recommended":false,"language":"Multi","languages":["sub"],"iconUrl":""},"changelog":["1.0.0: Initial Vesper port."]}
+    {
+      "file": "vesper-uniquestream-1.0.0.zip",
+      "category": "Anime",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime (JSON API)",
+        "recommended": false,
+        "language": "Japanese Sub/Dub",
+        "languages": [
+          "sub",
+          "dub"
+        ],
+        "iconUrl": ""
+      },
+      "changelog": [
+        "1.0.0: Initial Vesper port."
+      ]
+    },
+    {
+      "file": "vesper-tokyoinsider-1.0.0.zip",
+      "category": "Anime",
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime (HTML scrape)",
+        "recommended": false,
+        "language": "Japanese",
+        "languages": [
+          "sub"
+        ],
+        "iconUrl": ""
+      },
+      "changelog": [
+        "1.0.0: Initial Vesper port."
+      ]
+    }
   ]
 }

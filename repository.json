@@ -3,7 +3,7 @@
   "repositoryId": "vesper-providers",
   "name": "Vesper Providers",
   "enabled": true,
-  "publishedAtMs": 1797809258263,
+  "publishedAtMs": 1797807745556,
   "publicKeyJwk": {
     "kty": "EC",
     "crv": "P-256",
@@ -11,10 +11,62 @@
     "y": "NdKoLY4_lNcdlgYnxO3mwujBMy613yRPfW1coZeC0wg"
   },
   "modules": [
-    {"moduleId":"vesper-uniquestream","name":"Vesper UniqueStream","moduleFamilyId":"vesper_uniquestream_v1","moduleIdentity":"VP-VID-1001-UNIQUESTREAM","moduleIdentityNumber":1001,"contentType":"video","version":"1.0.0","minAppVersion":"9.0.112","packageUrl":"https://raw.githubusercontent.com/maxlander2004/vesper-providers/main/modules/uniquestream/vesper-uniquestream-1.0.0.zip","packagePath":"/maxlander2004/vesper-providers/main/modules/uniquestream/vesper-uniquestream-1.0.0.zip","sha256":"0b2095707c47c194545260111aedb2cc19d7a0a5064df221540e51a0cb6c39b9","signature":"kbCcSElAjjbDAdZRtoXkKLdN6l3xMoVuZi8TgqndxMFA4HURQqT0wq3mT2KE+NtdnTY/KD3umlWXOVe9Z18lkQ==","publishedAtMs":1797809258263,"changelog":["1.0.0: Initial Vesper port of Vega provider."],"presentation":{"category":"Anime","purpose":"Anime (JSON API)","recommended":false,"language":"Japanese Sub/Dub","languages":["sub","dub"],"iconUrl":""}},
-    {"moduleId":"vesper-tokyoinsider","name":"Vesper TokyoInsider","moduleFamilyId":"vesper_tokyoinsider_v1","moduleIdentity":"VP-VID-1002-TOKYOINSIDER","moduleIdentityNumber":1002,"contentType":"video","version":"1.0.0","minAppVersion":"9.0.112","packageUrl":"https://raw.githubusercontent.com/maxlander2004/vesper-providers/main/modules/tokyoinsider/vesper-tokyoinsider-1.0.0.zip","packagePath":"/maxlander2004/vesper-providers/main/modules/tokyoinsider/vesper-tokyoinsider-1.0.0.zip","sha256":"2af0125f7272d3fe3d9e1cf93c64c8459fdbd47ca5bb927347bcc6ffb4776135","signature":"OsQJiMNpkysKJF62TcVPy/YB273BtuxTbQFXVsAE6U3D7+c/1fcurWIy9xw73u7Nke8QkF9N/9xMGUapRcK6hQ==","publishedAtMs":1797809258263,"changelog":["1.0.0: Initial Vesper port of Vega provider."],"presentation":{"category":"Anime","purpose":"Anime (HTML scrape)","recommended":false,"language":"Japanese","languages":["sub"],"iconUrl":""}},
-    {"moduleId":"vesper-netflixmirror","name":"Vesper NetflixMirror","moduleFamilyId":"vesper_netflixmirror_v1","moduleIdentity":"VP-VID-1003-NETFLIXMIRROR","moduleIdentityNumber":1003,"contentType":"video","version":"1.0.0","minAppVersion":"9.0.112","packageUrl":"https://raw.githubusercontent.com/maxlander2004/vesper-providers/main/modules/netflixmirror/vesper-netflixmirror-1.0.0.zip","packagePath":"/maxlander2004/vesper-providers/main/modules/netflixmirror/vesper-netflixmirror-1.0.0.zip","sha256":"14f5cb7cf6b69cac810b9fe7b99f8b9ecfb11dcd4555f3e382f2dfbcf36664a9","signature":"msKfMwDy3ZIiOta8+DC0t+pBMo7tUjxn3sKokTh/VIbEwFeMXXxPeJRYkIvVDSEofRqHHut0odslbBB7U2yUKw==","publishedAtMs":1797809258263,"changelog":["1.0.0: Initial Vesper port of Vega provider."],"presentation":{"category":"Movies & TV","purpose":"Movies and series (NetMirror)","recommended":false,"language":"Multi","languages":["sub"],"iconUrl":""}},
-    {"moduleId":"vesper-primemirror","name":"Vesper PrimeMirror","moduleFamilyId":"vesper_primemirror_v1","moduleIdentity":"VP-VID-1004-PRIMEMIRROR","moduleIdentityNumber":1004,"contentType":"video","version":"1.0.0","minAppVersion":"9.0.112","packageUrl":"https://raw.githubusercontent.com/maxlander2004/vesper-providers/main/modules/primemirror/vesper-primemirror-1.0.0.zip","packagePath":"/maxlander2004/vesper-providers/main/modules/primemirror/vesper-primemirror-1.0.0.zip","sha256":"55097d91ec2e8ca430310be1224e171af75d0acb52aeb2f03ac4d7ac4ac5c625","signature":"/Pw7tfsh5S2BmcfAnl/25/GQKelC3J3at1+SIU9lA51vZAds2wJ/l7m1BaH1IYLeePGHjJ3AOj7vuun708vv0w==","publishedAtMs":1797809258263,"changelog":["1.0.0: Initial Vesper port of Vega provider."],"presentation":{"category":"Movies & TV","purpose":"Movies and series (PrimeMirror)","recommended":false,"language":"Multi","languages":["sub"],"iconUrl":""}},
-    {"moduleId":"vesper-disneymirror","name":"Vesper DisneyMirror","moduleFamilyId":"vesper_disneymirror_v1","moduleIdentity":"VP-VID-1005-DISNEYMIRROR","moduleIdentityNumber":1005,"contentType":"video","version":"1.0.0","minAppVersion":"9.0.112","packageUrl":"https://raw.githubusercontent.com/maxlander2004/vesper-providers/main/modules/disneymirror/vesper-disneymirror-1.0.0.zip","packagePath":"/maxlander2004/vesper-providers/main/modules/disneymirror/vesper-disneymirror-1.0.0.zip","sha256":"b602d3cd020097be372cd1cae8aa797f358e2014bded85d12db480e512e1744c","signature":"TFOmhCv7G4Ncy2ygM5f8oiEytsCPCbkBEH2LR+gtHJcU0f2/Ao3bY6R5bk4eSEbfiiNcxfifQzf0lVRDzZ90wA==","publishedAtMs":1797809258263,"changelog":["1.0.0: Initial Vesper port of Vega provider."],"presentation":{"category":"Movies & TV","purpose":"Movies and series (DisneyMirror)","recommended":false,"language":"Multi","languages":["sub"],"iconUrl":""}}
+    {
+      "moduleId": "vesper-uniquestream",
+      "name": "Vesper UniqueStream",
+      "moduleFamilyId": "vesper_uniquestream_v1",
+      "moduleIdentity": "VP-VID-1001-UNIQUESTREAM",
+      "moduleIdentityNumber": 1001,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/vesper-providers/main/modules/uniquestream/vesper-uniquestream-1.0.0.zip",
+      "packagePath": "/maxlander2004/vesper-providers/main/modules/uniquestream/vesper-uniquestream-1.0.0.zip",
+      "sha256": "0b2095707c47c194545260111aedb2cc19d7a0a5064df221540e51a0cb6c39b9",
+      "signature": "ZH63j5aYYNFGPncVDflInPSRS5bxdZL3EO1Zj0F9rC3oTglcZcTmK6xFddUTr6GB7RgHLXA67qAgWsXLNnbvZA==",
+      "publishedAtMs": 1797807745556,
+      "changelog": [
+        "1.0.0: Initial Vesper port of Vega provider."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime (JSON API)",
+        "recommended": false,
+        "language": "Japanese Sub/Dub",
+        "languages": [
+          "sub",
+          "dub"
+        ],
+        "iconUrl": ""
+      }
+    },
+    {
+      "moduleId": "vesper-tokyoinsider",
+      "name": "Vesper TokyoInsider",
+      "moduleFamilyId": "vesper_tokyoinsider_v1",
+      "moduleIdentity": "VP-VID-1002-TOKYOINSIDER",
+      "moduleIdentityNumber": 1002,
+      "contentType": "video",
+      "version": "1.0.0",
+      "minAppVersion": "9.0.112",
+      "packageUrl": "https://raw.githubusercontent.com/maxlander2004/vesper-providers/main/modules/tokyoinsider/vesper-tokyoinsider-1.0.0.zip",
+      "packagePath": "/maxlander2004/vesper-providers/main/modules/tokyoinsider/vesper-tokyoinsider-1.0.0.zip",
+      "sha256": "2af0125f7272d3fe3d9e1cf93c64c8459fdbd47ca5bb927347bcc6ffb4776135",
+      "signature": "dEbw9hmNKhrtfjlveeEwq0UEuvVnknXvkgXRjfwr9WEsPn//N5UQTU4WxHjvvMQyVjmrzXAGVWUi9YImdxAKhg==",
+      "publishedAtMs": 1797807745556,
+      "changelog": [
+        "1.0.0: Initial Vesper port of Vega provider."
+      ],
+      "presentation": {
+        "category": "Anime",
+        "purpose": "Anime (HTML scrape)",
+        "recommended": false,
+        "language": "Japanese",
+        "languages": [
+          "sub"
+        ],
+        "iconUrl": ""
+      }
+    }
   ]
 }
