@@ -1,0 +1,17 @@
+{
+  "moduleId": "vesper-tokyoinsider",
+  "name": "Vesper TokyoInsider",
+  "version": "1.0.0",
+  "contractVersion": 4,
+  "moduleFamilyId": "vesper_tokyoinsider_v1",
+  "moduleIdentity": "VP-VID-1002-TOKYOINSIDER",
+  "moduleIdentityNumber": 1002,
+  "contentType": "video",
+  "minAppVersion": "9.0.112",
+  "releaseTrack": "stable",
+  "config": {
+    "runtime": {
+      "entry": "index.js"
+    }
+  }
+}
