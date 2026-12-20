@@ -1,0 +1,1 @@
+{"moduleId":"vesper-disneymirror","name":"Vesper DisneyMirror","version":"1.0.0","contractVersion":4,"moduleFamilyId":"vesper_disneymirror_v1","moduleIdentity":"VP-VID-1005-DISNEYMIRROR","moduleIdentityNumber":1005,"contentType":"video","minAppVersion":"9.0.112","releaseTrack":"stable","config":{"runtime":{"entry":"index.js"}}}

@@ -1,0 +1,1 @@
+{"moduleId":"vesper-primemirror","name":"Vesper PrimeMirror","version":"1.0.0","contractVersion":4,"moduleFamilyId":"vesper_primemirror_v1","moduleIdentity":"VP-VID-1004-PRIMEMIRROR","moduleIdentityNumber":1004,"contentType":"video","minAppVersion":"9.0.112","releaseTrack":"stable","config":{"runtime":{"entry":"index.js"}}}
