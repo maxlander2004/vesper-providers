@@ -11,8 +11,7 @@ https://github.com/maxlander2004/vesper-providers
 
 ## Providers
 
-- Vesper UniqueStream (vesper-uniquestream) - anime JSON API.
-- Vesper TokyoInsider (vesper-tokyoinsider) - anime HTML scrape.
+No modules are published yet.
 
 ## License and attribution
 
